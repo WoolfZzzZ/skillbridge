@@ -1,0 +1,25 @@
+{
+  "name": "skillbridge-root",
+  "version": "1.0.0",
+  "description": "SkillBridge — Full-Stack Freelance Project Marketplace",
+  "private": true,
+  "scripts": {
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev"
+  },
+  "keywords": [
+    "freelance",
+    "marketplace",
+    "mern",
+    "socket.io",
+    "react",
+    "node",
+    "mongodb"
+  ],
+  "author": "SkillBridge Team",
+  "license": "MIT"
+}
